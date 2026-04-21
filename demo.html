@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>ThelemaTime — Demo</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; }
+  h1 { font-weight: normal; }
+  .row { padding: 0.75rem 0; border-bottom: 1px solid #ddd; }
+  .row .label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: #888; }
+  .row .value { font-size: 1.1rem; margin-top: 0.25rem; }
+</style>
+</head>
+<body>
+<h1>ThelemaTime — Live Demo</h1>
+<p>Open this file in a browser after running <code>npm run build</code>.</p>
+
+<div class="row">
+  <div class="label">Latin (default)</div>
+  <div class="value"><span class="date93"></span></div>
+</div>
+
+<div class="row">
+  <div class="label">English</div>
+  <div class="value"><span class="date93" data-lang="english"></span></div>
+</div>
+
+<div class="row">
+  <div class="label">Symbol</div>
+  <div class="value"><span class="date93" data-lang="symbol"></span></div>
+</div>
+
+<div class="row">
+  <div class="label">Poor Latin (ASCII)</div>
+  <div class="value"><span class="date93" data-lang="poor-latin"></span></div>
+</div>
+
+<div class="row">
+  <div class="label">No degrees, no weekday</div>
+  <div class="value"><span class="date93" data-show-deg="false" data-show-dow="false"></span></div>
+</div>
+
+<div class="row">
+  <div class="label">Historic date: Crowley's death (Dec 1 1947)</div>
+  <div class="value"><span class="date93" data-evdate="1947-12-01T00:00:00Z"></span></div>
+</div>
+
+<script src="./dist/thelematime.min.js"></script>
+</body>
+</html>
